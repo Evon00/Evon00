@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:5E81AC&height=180&section=header&text=Yu%20Jae%20Hyeok&fontColor=ECEFF4&fontSize=48&fontAlignY=38&desc=설계부터%20운영까지%20책임지는%20백엔드%20개발자&descSize=16&descAlignY=60" width="100%" alt="header"/>
 
 <p align="center">
-  <a href="https://evon00.site"><img src="https://img.shields.io/badge/Blog-evon00.site-5E81AC?style=flat-square&logo=hashnode&logoColor=white"/></a>
+  <a href="https://evon00.dev"><img src="https://img.shields.io/badge/Blog-evon00.site-5E81AC?style=flat-square&logo=hashnode&logoColor=white"/></a>
   <a href="mailto:dbwogur36@gmail.com"><img src="https://img.shields.io/badge/Email-dbwogur36@gmail.com-88C0D0?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://solved.ac/dbwogur36"><img src="https://img.shields.io/badge/solved.ac-dbwogur36-A3BE8C?style=flat-square&logo=codeforces&logoColor=white"/></a>
 </p>
